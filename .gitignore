@@ -1,2 +1,17 @@
 checkpoints/
 *.ckpt
+
+# React app build/deps
+/dashboard-react/node_modules/
+/dashboard-react/dist/
+/dashboard-react/.vite/
+
+# Dashboard Python cache/build artifacts
+/dashboard/__pycache__/
+/dashboard/**/*.pyc
+/dashboard/.pytest_cache/
+
+# Common local env and temp files
+/.venv/
+/venv/
+*.log

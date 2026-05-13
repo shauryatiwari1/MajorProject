@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+matplotlib
+darts
+prophet
+pytorch-lightning
+pytorch-forecasting
